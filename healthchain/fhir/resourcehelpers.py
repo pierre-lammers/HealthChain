@@ -67,7 +67,7 @@ def create_condition(
         clinicalStatus=create_single_codeable_concept(
             code=clinical_status,
             display=clinical_status.capitalize(),
-            system="http://terminology.hl7.org/CodeSystem/condition-clinical",
+            system="http://terminology.hl7.org/CodeSystem/condition-clinicalstatus",
         ),
         code=condition_code,
     )
